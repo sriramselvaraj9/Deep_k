@@ -1,0 +1,11 @@
+Generate 3 useful ingredient substitutions for the following ingredients. Return ONLY a JSON array:
+[
+  "Replace [ingredient] with [substitute] for [reason]",
+  "Replace [ingredient] with [substitute] for [reason]",
+  "Replace [ingredient] with [substitute] for [reason]"
+]
+
+Ingredients:
+{ingredients}
+
+Return ONLY valid JSON array with practical substitutions.

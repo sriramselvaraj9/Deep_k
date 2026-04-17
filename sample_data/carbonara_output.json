@@ -1,0 +1,49 @@
+{
+  "id": 2,
+  "url": "https://www.foodnetwork.com/recipes/pasta-carbonara",
+  "title": "Pasta Carbonara",
+  "cuisine": "Italian",
+  "prep_time": "10 mins",
+  "cook_time": "20 mins",
+  "total_time": "30 mins",
+  "servings": 4,
+  "difficulty": "medium",
+  "ingredients": [
+    {"quantity": "1", "unit": "lb", "item": "spaghetti"},
+    {"quantity": "6", "unit": "oz", "item": "pancetta"},
+    {"quantity": "3", "unit": "large", "item": "eggs"},
+    {"quantity": "2", "unit": "oz", "item": "pecorino romano cheese"},
+    {"quantity": "1", "unit": "tsp", "item": "black pepper"},
+    {"quantity": "1", "unit": "tsp", "item": "salt"}
+  ],
+  "instructions": [
+    "Bring a large pot of salted water to boil and cook spaghetti according to package directions.",
+    "While pasta cooks, chop pancetta and cook in a large skillet over medium heat until crispy.",
+    "In a bowl, whisk together eggs, grated cheese, and black pepper.",
+    "Drain pasta, reserving 1 cup pasta water.",
+    "Add hot pasta to pancetta pan, remove from heat.",
+    "Stir in egg mixture quickly, tossing constantly. Add pasta water as needed for creaminess.",
+    "Season with salt and pepper. Serve immediately."
+  ],
+  "nutrition_estimate": {
+    "calories": 520,
+    "protein": "28g",
+    "carbs": "45g",
+    "fat": "22g"
+  },
+  "substitutions": [
+    "Replace pancetta with bacon for a smokier flavor.",
+    "Substitute pecorino romano with parmesan cheese for a milder taste.",
+    "Use heavy cream mixed with eggs for a richer sauce."
+  ],
+  "shopping_list": {
+    "pantry": ["spaghetti", "salt", "black pepper"],
+    "meat": ["pancetta"],
+    "dairy": ["eggs", "pecorino romano cheese"]
+  },
+  "related_recipes": [
+    "Fettuccine Alfredo",
+    "Spaghetti Aglio e Olio",
+    "Cacio e Pepe"
+  ]
+}

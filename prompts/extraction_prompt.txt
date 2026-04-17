@@ -1,0 +1,24 @@
+Extract structured recipe data from the following content. Return ONLY a JSON object with this exact structure:
+{
+  "title": "recipe name",
+  "cuisine": "cuisine type",
+  "prep_time": "time in format like '15 mins'",
+  "cook_time": "time in format like '30 mins'",
+  "total_time": "time in format like '45 mins'",
+  "servings": number,
+  "difficulty": "easy/medium/hard",
+  "ingredients": [
+    {"quantity": "amount", "unit": "unit", "item": "ingredient name"},
+    ...
+  ],
+  "instructions": [
+    "step 1",
+    "step 2",
+    ...
+  ]
+}
+
+Content to extract from:
+{content}
+
+Return ONLY valid JSON, no other text.

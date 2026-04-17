@@ -1,0 +1,6 @@
+Suggest 3 related recipes that would pair well with: {title}
+
+Return ONLY a JSON array of strings:
+["Recipe 1", "Recipe 2", "Recipe 3"]
+
+Suggestions should be complementary dishes or variations.

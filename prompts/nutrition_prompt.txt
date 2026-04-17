@@ -1,0 +1,12 @@
+Based on the following recipe information, estimate nutritional values per serving. Return ONLY a JSON object:
+{
+  "calories": number,
+  "protein": "grams like '12g'",
+  "carbs": "grams like '30g'",
+  "fat": "grams like '20g'"
+}
+
+Recipe:
+{recipe_info}
+
+Return ONLY valid JSON with realistic nutritional estimates based on the ingredients and servings.
